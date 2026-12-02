@@ -28,6 +28,7 @@ namespace APIGigaChat
                 return;
             }
 
+
             List<Request.Message> DialogHistory = new List<Request.Message>();
 
             while (true)
